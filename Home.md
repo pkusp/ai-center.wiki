@@ -6,6 +6,6 @@
     - [52NLP](www.52nlp.com)
 
 ### 目录
-- [机器学习相关比赛项目](https://github.com/pkusp/AI_kernels/wiki/Home/competitions)
+- [机器学习相关比赛项目](https://github.com/pkusp/AI_kernels/wiki/competitions)
 
 ### *持续更新中...*
