@@ -3,7 +3,7 @@
 - 分享一些有用的网站：
      [kaggle](www.kaggle.com)|
      [天池](https://tianchi.aliyun.com/)|
-     [52NLP](www.52nlp.cn)|
+     [52NLP](http://www.52nlp.cn/)|
 
 ### 目录
 - [机器学习相关比赛项目](https://github.com/pkusp/AI_kernels/wiki/competitions)
