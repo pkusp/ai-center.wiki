@@ -1,2 +1,5 @@
 - [[home]]
 - [[competitions]]
+    - [[天池]]
+    - [[Kaggle]]
+    - [[DataCastle]]
